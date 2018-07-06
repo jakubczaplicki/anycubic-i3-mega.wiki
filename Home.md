@@ -15,3 +15,8 @@ Thingverse items
 * [AnyCubic i3 Mega Calibration Cube](https://www.thingiverse.com/thing:2428273)
 * [#3DBenchy - The jolly 3D printing torture-test by CreativeTools.se](https://www.thingiverse.com/thing:763622)
 * [Better XYZ Cube](https://www.thingiverse.com/thing:2939079)
+
+# Upgrades
+
+Extruder
+* [Titan Extruder](https://e3d-online.com/titan-extruder)
