@@ -2,12 +2,16 @@ Welcome to the anycubic-i3-mega wiki!
 
 # Calibration materials
 
+Bed
+* [Anycubic i3 Mega bed alignment / issues / tweaking, funkster dot org](https://www.youtube.com/watch?v=ZKN3xifTyxI)
+* [Anycubic i3 Mega Bed Leveling - My Solution, Sean O'Brien](https://www.youtube.com/watch?v=7_FSXPmIDy4)
+
 Extruder
 * [3D printing guides - Calibrating your extruder, Thomas Sanladerer](https://www.youtube.com/watch?v=YUPfBJz3I6Y)
 
-Bed
-* [Anycubic i3 Mega bed alignment / issues / tweaking, funkster dot org](https://www.youtube.com/watch?v=ZKN3xifTyxI)
-* [Anycubic i3 Mega Bed Leveling - My Solution, Sean O'Brien
-](https://www.youtube.com/watch?v=7_FSXPmIDy4)
-
 PID
+
+Thingverse items
+* [AnyCubic i3 Mega Calibration Cube](https://www.thingiverse.com/thing:2428273)
+* [#3DBenchy - The jolly 3D printing torture-test by CreativeTools.se](https://www.thingiverse.com/thing:763622)
+* [Better XYZ Cube](https://www.thingiverse.com/thing:2939079)
