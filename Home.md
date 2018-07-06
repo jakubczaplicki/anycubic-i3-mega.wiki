@@ -2,6 +2,9 @@ Welcome to the anycubic-i3-mega wiki!
 
 # Calibration materials
 
+General information
+* [HowTo Calibrate, Tune and Fine Tune your printer and filament](https://www.3dhubs.com/talk/thread/howto-calibrate-tune-and-fine-tune-your-printer-and-filament)
+
 Bed
 * [Anycubic i3 Mega bed alignment / issues / tweaking, funkster dot org](https://www.youtube.com/watch?v=ZKN3xifTyxI)
 * [Anycubic i3 Mega Bed Leveling - My Solution, Sean O'Brien](https://www.youtube.com/watch?v=7_FSXPmIDy4)
