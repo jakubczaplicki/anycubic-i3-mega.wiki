@@ -12,6 +12,9 @@ Bed
 Extruder
 * [3D printing guides - Calibrating your extruder, Thomas Sanladerer](https://www.youtube.com/watch?v=YUPfBJz3I6Y)
 
+Nozzles
+* [Everything about nozzles with a different diameter](https://www.youtube.com/watch?time_continue=48&v=XvSNQ7rVDio)
+
 PID
 
 Thingverse items
