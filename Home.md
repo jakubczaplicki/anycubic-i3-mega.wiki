@@ -27,3 +27,7 @@ Extruder
 
 Nozzles
 * [Everything about nozzles with a different diameter](https://www.youtube.com/watch?time_continue=48&v=XvSNQ7rVDio)
+
+# Filaments
+
+* https://www.simplify3d.com/support/materials-guide/properties-table/
