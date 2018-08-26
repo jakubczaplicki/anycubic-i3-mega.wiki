@@ -12,6 +12,7 @@ Bed
 Extruder
 * [3D printing guides - Calibrating your extruder, Thomas Sanladerer](https://www.youtube.com/watch?v=YUPfBJz3I6Y)
 * [How To Calibrate Your Extruder](https://www.matterhackers.com/articles/how-to-calibrate-your-extruder)
+* [The Art of 3D Printing // HOW TO // Extruder + Flow Rate Calibration](https://www.youtube.com/watch?v=Gz8lieo0Nx8)
 
 PID
 
